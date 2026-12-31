@@ -2,7 +2,7 @@
 
 # Etherpad Loadtest
 ## Setup
-1. Enable Load Testing in your Etherpad ``settings.json`` by setting ``"loadTest":true``.
+1. Enable Load Testing in your Etherpad ``settings.json`` by setting ``"loadTest":true`` (see [Load testing](https://docs.etherpad.org/deployment.html#load-testing) in the Etherpad docs).
 2. Reload Etherpad instance.
 3. Install etherpad-load-test globally via ``npm install -g etherpad-load-test``.
 4. Use etherpad-loadtest command (cf. Usage).
